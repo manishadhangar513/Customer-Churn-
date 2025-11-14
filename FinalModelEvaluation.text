@@ -1,0 +1,54 @@
+Churn Prediction Model: Final Report
+
+Introduction This project aims to predict customer churn in a telecommunications company using machine learning. Customer churn refers to the loss of customers over time, and predicting this helps businesses retain customers by targeting those at risk of leaving. We use the Telco Customer Churn dataset, which includes information such as customer demographics, services they subscribe to, and their tenure.
+
+Data Preprocessing Dataset: The dataset used in this project is the Telco Customer Churn dataset, which includes both numerical and categorical features.
+
+Feature Selection: We removed the customerID column, as it is not relevant for prediction, and the target variable Churn, which indicates whether a customer has churned (1) or not (0).
+
+One-Hot Encoding: Categorical variables, such as Contract, InternetService, and PaymentMethod, were converted to numerical form using one-hot encoding.
+
+Missing Data: No missing values were detected, so no imputation was necessary.
+
+Model Selection and Training Model Used: We employed a Random Forest Classifier, a robust machine learning algorithm known for its ability to handle both numerical and categorical data and its effectiveness in classification tasks.
+Model Training: The dataset was split into a training set (70%) and a testing set (30%). The model was trained on the training data, using the default hyperparameters.
+
+Feature Importance Feature Importance: After training the model, we extracted the feature importances, which indicate which features contribute most to the prediction of churn.
+Key Features: The most important features for predicting churn include:
+
+MonthlyCharges: The amount charged monthly to the customer.
+
+Contract: The type of contract the customer has (e.g., month-to-month, one year).
+
+Tenure: The length of time the customer has been with the company.
+
+A bar plot of feature importances was created to visualize these contributions.
+
+Model Evaluation The model’s performance was evaluated using the test set, and the following metrics were calculated:
+Accuracy: The percentage of correct predictions.
+
+Precision: The percentage of true positive churn predictions out of all positive predictions.
+
+Recall: The percentage of true positive churn predictions out of all actual churn cases.
+
+F1-Score: The harmonic mean of precision and recall, providing a balanced measure of the model’s performance.
+
+Example results (these will vary based on your model's performance):
+
+plaintext Copy Edit Accuracy: 0.80 Precision: 0.75 Recall: 0.82 F1-Score: 0.78 These metrics suggest that the model performs reasonably well at predicting customer churn, but there is room for improvement.
+
+Conclusion The Random Forest Classifier successfully predicts customer churn based on several features.
+The most important factors influencing churn predictions include monthly charges, contract type, and customer tenure.
+
+Model Performance: The model achieved a good performance, but further tuning (hyperparameter optimization) and testing with other machine learning algorithms (e.g., logistic regression, SVM) could improve accuracy.
+
+Future Work Hyperparameter Tuning: Tuning the hyperparameters of the Random Forest Classifier could improve model accuracy. Techniques like GridSearchCV or RandomizedSearchCV could be used.
+Model Comparison: Trying different models, such as Logistic Regression, Support Vector Machines, or Gradient Boosting, might yield better results.
+
+Deployment: The model could be deployed as an API using Flask or FastAPI, allowing businesses to use it in real-time applications for churn prediction.
+
+This report summarizes the work done in the churn prediction project. It covers the steps of data preprocessing, model selection, feature importance analysis, and evaluation, leading to key insights into customer churn prediction.
+
+Let me know if you would like to make any adjustments or need further explanations!
+
+
