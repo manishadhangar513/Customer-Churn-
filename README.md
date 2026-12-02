@@ -18,3 +18,7 @@ Scikit-learn
 Classification metrics and cross-validation
 GridSearchCV
 
+📊 Model Performance 
+
+<p align="center">   <img src="customer-churn-analysis.png" alt="Customer Churn Model Performance Dashboard" width="100%"> </p>
+
